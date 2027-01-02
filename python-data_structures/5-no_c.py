@@ -2,6 +2,8 @@
 def no_c(my_string):
     a=''
     for i in my_string:
-        if i != 'c' or i != 'C':
+        if i == 'c' or i == 'C':
+            a = a + ''
+        else:
             a = a + i
-    return a`
+    return a
