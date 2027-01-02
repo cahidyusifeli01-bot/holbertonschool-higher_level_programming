@@ -2,4 +2,4 @@
 def print_list_integer(my_list=[]):
     for i in my_list:
         if 47 < ord(i) < 58: 
-            print('{}'.format(i))
+            print('{:d}'.format(i))
