@@ -2,7 +2,7 @@
 def square_matrix_simple(matrix=[]):
     a = []
     for i in matrix:
-        b=[]
+        b = []
         for k in i:
             b += [k**2]
         a += [b]
