@@ -8,5 +8,5 @@ def new_in_list(my_list, idx, element):
             if i == idx:
                 a = a + [element]
             else:
-                a = a + my_list [i]
+                a = a + [my_list[i]]
         return a
