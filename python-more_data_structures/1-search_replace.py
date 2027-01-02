@@ -5,5 +5,5 @@ def search_replace(my_list, search, replace):
         if i == search:
             a += [replace]
         else:
-            a += [my_list[i]]
-    return
+            a += [i]
+    return a
