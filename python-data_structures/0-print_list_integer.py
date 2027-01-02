@@ -1,4 +1,5 @@
 #!/usr/bin/python3
 def print_list_integer(my_list=[]):
     for i in my_list:
-        print(i)
+        if 47 < ord(i) < 58: 
+            print('{}'.format(i))
