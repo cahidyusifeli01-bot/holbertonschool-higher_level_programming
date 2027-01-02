@@ -2,4 +2,4 @@
 def print_sorted_dictionary(a_dictionary):
     a = sorted(a_dictionary))
     for i in a:
-        print(i)
+        print('{}: {}'.format(i, a[i]))
